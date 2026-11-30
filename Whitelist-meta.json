@@ -17,26 +17,6 @@
     "status": "clear",
     "debt": null
   },
-  "601172097287": {
-    "addedBy": "DenzResellerMalay",
-    "addedAt": "2026-09-10T08:11:13.160Z",
-    "status": "clear",
-    "debt": {
-      "totalAmount": 1,
-      "paidAmount": 1,
-      "remainingAmount": 0,
-      "dueAt": "2026-09-17T08:11:13.160Z",
-      "createdAt": "2026-09-10T08:11:13.160Z",
-      "history": [
-        {
-          "type": "full",
-          "amount": 1,
-          "at": "2026-09-10T10:50:22.311Z",
-          "by": "DenzResellerMalay"
-        }
-      ]
-    }
-  },
   "60175152663": {
     "addedBy": "DenzResellerMalay",
     "addedAt": "2026-09-10T08:34:39.369Z",
@@ -302,5 +282,25 @@
     "addedAt": "2026-11-28T10:01:01.570Z",
     "status": "clear",
     "debt": null
+  },
+  "601161058927": {
+    "addedBy": "DenzResellerMalay",
+    "addedAt": "2026-09-10T08:11:13.160Z",
+    "status": "clear",
+    "debt": {
+      "totalAmount": 1,
+      "paidAmount": 1,
+      "remainingAmount": 0,
+      "dueAt": "2026-09-17T08:11:13.160Z",
+      "createdAt": "2026-09-10T08:11:13.160Z",
+      "history": [
+        {
+          "type": "full",
+          "amount": 1,
+          "at": "2026-09-10T10:50:22.311Z",
+          "by": "DenzResellerMalay"
+        }
+      ]
+    }
   }
 }
