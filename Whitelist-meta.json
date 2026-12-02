@@ -302,5 +302,18 @@
         }
       ]
     }
+  },
+  "60174997423": {
+    "addedBy": "NishStore",
+    "addedAt": "2026-12-02T15:10:10.736Z",
+    "status": "hutang",
+    "debt": {
+      "totalAmount": 3,
+      "paidAmount": 0,
+      "remainingAmount": 3,
+      "dueAt": "2026-12-09T15:10:10.737Z",
+      "createdAt": "2026-12-02T15:10:10.737Z",
+      "history": []
+    }
   }
 }
