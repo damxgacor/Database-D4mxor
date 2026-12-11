@@ -363,5 +363,11 @@
       "createdAt": "2026-12-11T07:12:12.448Z",
       "history": []
     }
+  },
+  "60139304978": {
+    "addedBy": "Topek",
+    "addedAt": "2026-12-11T18:03:23.433Z",
+    "status": "clear",
+    "debt": null
   }
 }
