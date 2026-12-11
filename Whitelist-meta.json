@@ -350,5 +350,18 @@
     "addedAt": "2026-12-10T12:40:04.279Z",
     "status": "clear",
     "debt": null
+  },
+  "60137515953": {
+    "addedBy": "DenzResellerMalay",
+    "addedAt": "2026-12-11T07:12:12.448Z",
+    "status": "hutang",
+    "debt": {
+      "totalAmount": 1,
+      "paidAmount": 0,
+      "remainingAmount": 1,
+      "dueAt": "2026-12-18T07:12:12.448Z",
+      "createdAt": "2026-12-11T07:12:12.448Z",
+      "history": []
+    }
   }
 }
