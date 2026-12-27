@@ -424,5 +424,11 @@
     "addedAt": "2026-12-06T03:07:28.548Z",
     "status": "clear",
     "debt": null
+  },
+  "60105581815": {
+    "addedBy": "NishStore",
+    "addedAt": "2026-12-27T06:29:27.510Z",
+    "status": "clear",
+    "debt": null
   }
 }
